@@ -1,0 +1,27 @@
+# Encrypted storage and keys (never commit sensitive material)
+storage/
+keys/
+
+# Secrets and credentials
+secret.txt
+secrets.txt
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Rust build artifacts
+cli/target/
+/nyxgate
+
+# Test files
+*.enc
+*.dec
